@@ -395,7 +395,58 @@ class MyFragmentViewModel @Inject constructor(
 **3、请求结果截图**
 <img src="https://github.com/cl-6666/mvvm-framework/blob/master/img/wireless.png" alt="演示"/>  
 
-## 5.写了一些常用的拓展函数
+## 5.下载方法介绍  
+``` kotlin
+    //注入方法
+   @Inject
+    lateinit var downLoadManager: DownLoadManager
+
+   /**
+     * 下载演示
+     */
+    suspend fun downloadPictures() {
+//        val apkDir = File(Environment.getExternalStorageDirectory(), "YourApp/apks")
+//        apkDir.mkdirs()
+//        val apkFile = File(apkDir, "your_apk_file_name.apk")
+        downLoadManager.downLoad("TAG",
+            "http://172.31.51.252:9999/hybd/bagl/app/1.2.1_20240220.apk",
+            "",
+            "",
+            reDownload = false,
+            whetherHttps = false,
+            object : OnDownLoadListener {
+                override fun onDownLoadPrepare(key: String) {
+                    TODO("Not yet implemented")
+                }
+
+                override fun onDownLoadError(key: String, throwable: Throwable) {
+                    TODO("Not yet implemented")
+                }
+
+                override fun onDownLoadSuccess(key: String, path: String, size: Long) {
+                    TODO("Not yet implemented")
+                }
+
+                override fun onDownLoadPause(key: String) {
+                    TODO("Not yet implemented")
+                }
+
+                override fun onUpdate(
+                    key: String,
+                    progress: Int,
+                    read: Long,
+                    count: Long,
+                    done: Boolean
+                ) {
+                    TODO("Not yet implemented")
+                }
+            })
+    }
+
+```
+
+
+## 6.写了一些常用的拓展函数
 ``` kotlin
  算了不写了，这个不重要，想具体看的话可以在
  me.hgj.jetpackmvvm.ext.util
@@ -403,7 +454,7 @@ class MyFragmentViewModel @Inject constructor(
  的包中看，反正你也可以自己写，按照自己的喜好与需求来
 ```
 
-## 6.项目使用的三方库及其简单示例和资料
+## 7.项目使用的三方库及其简单示例和资料
 
 * [Kotlin](https://github.com/JetBrains/kotlin)
 * Jetpack
