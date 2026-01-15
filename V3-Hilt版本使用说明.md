@@ -17,9 +17,9 @@ allprojects {
 dependencies {
   ...
     //框架地址
-    implementation 'com.github.cl-6666:mvvm-framework:v3.1.0'
+       implementation 'com.github.cl-6666:mvvm-framework:v3.2.3'
     //hilt官方地址：https://developer.android.google.cn/training/dependency-injection/hilt-android?hl=zh-cn
-    def hilt_version = "2.48.1"
+     def hilt_version = "2.51"
     api "com.google.dagger:hilt-android:$hilt_version"
     kapt "com.google.dagger:hilt-android-compiler:$hilt_version"
 }
