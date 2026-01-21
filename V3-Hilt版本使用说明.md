@@ -1,3 +1,13 @@
+
+## 版本更新历史：  
+- v3+：(最新)
+  - **架构现代化**：全面迁移至 Kotlin Flow (StateFlow/SharedFlow)
+  - **生命周期优化**：修复 Loading 显示时序，优化 Fragment 懒加载
+  - **内存安全**：修复 LoadingDialog 等组件的内存泄漏
+- v3.0.0：(2024年02月06日)
+  - 增加Hilt组件支持
+  - 代码优化
+
 ## 🚀 快速开始
 
 本教程将引导您使用 **Hilt** + **Flow** + **MVVM** 快速搭建一个现代化 Android 应用。
@@ -24,7 +34,7 @@ plugins {
 
 dependencies {
    // 1. MVVM 框架依赖 (请使用最新版本)
-   implementation 'com.github.cl-6666:mvvm-framework:v3.2.6'
+   implementation 'com.github.cl-6666:mvvm-framework:v3.2.7'
    
    // 2. Hilt 依赖注入 (推荐使用 2.51 或更高)
    implementation "com.google.dagger:hilt-android:2.51"
@@ -228,10 +238,13 @@ fun updateData(newData: String) {
 
 ## 🛠 常用三方库参考
 
-* [Kotlin Flow](https://developer.android.com/kotlin/flow): 替代 LiveData 的现代化响应式流。
-* [Hilt](https://dagger.dev/hilt/): Google 官方推荐的依赖注入库。
-* [Retrofit](https://github.com/square/retrofit) + [OkHttp](https://github.com/square/okhttp): 网络请求黄金搭档。
-* [Glide](https://github.com/bumptech/glide): 图片加载。
+*   **[Kotlin Flow](https://developer.android.com/kotlin/flow)**: 替代 LiveData 的现代化响应式流。
+*   **[Hilt](https://dagger.dev/hilt/)**: Google 官方推荐的依赖注入库。
+*   **[Retrofit](https://github.com/square/retrofit) + [OkHttp](https://github.com/square/okhttp)**: 网络请求黄金搭档。
+*   **[Coil](https://github.com/coil-kt/coil)**: 现代化的 Android 图片加载库 (Kotlin First)。
+*   **[BaseRecyclerViewAdapterHelper](https://github.com/CymChad/BaseRecyclerViewAdapterHelper)**: 强大灵活的 RecyclerView Adapter 封装库。
+*   **[Toaster](https://github.com/getActivity/Toaster)**: 一款精简、强大的 Android Toast 框架。
+*   **[ZLog](https://github.com/cl-6666/ZLog)**: 框架内置的日志库，支持文件打印和自动清理。
 
 ---
 
