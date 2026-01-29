@@ -34,7 +34,7 @@ plugins {
 
 dependencies {
    // 1. MVVM 框架依赖 (请使用最新版本)
-   implementation 'com.github.cl-6666:mvvm-framework:v3.2.7'
+   implementation 'com.github.cl-6666:mvvm-framework:v3.2.8'
    
    // 2. Hilt 依赖注入 (推荐使用 2.51 或更高)
    implementation "com.google.dagger:hilt-android:2.51"
